@@ -55,9 +55,8 @@ MAINTENANCE-CHECKLIST.a2ml, or SOFTWARE-DEVELOPMENT-APPROACH.a2ml in the reposit
 
 | Banned              | Use Instead        |
 |---------------------|--------------------|
-| TypeScript          | AffineScript (only where AffineScript cannot reach) |
-| ReScript            | AffineScript       |
-| Nix                 | Guix               |
+| TypeScript          | AffineScript           |
+| Node.js / npm       | Bun (tier 1); Deno as fallback |
 | Go                  | Rust               |
 | Python              | Julia / Rust       |
 

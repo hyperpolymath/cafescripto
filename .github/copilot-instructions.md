@@ -65,6 +65,8 @@ migration destination is AffineScript.
 
 ## Banned Languages
 
+- No TypeScript (use AffineScript)
+- No Node.js / npm (use Bun, tier 1; Deno is a permitted fallback)
 - No Go (use Rust)
 - No Python (use Julia or Rust)
 - No Nix (use Guix)
